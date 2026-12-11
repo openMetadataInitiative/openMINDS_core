@@ -27,7 +27,6 @@
       "_instruction": "Enter a short text describing this hardware product."
     },
     "digitalIdentifier": {
-      "type": "string",
       "_instruction": "Add the digital identifier for this hardware product.",
       "_linkedTypes": [
         "core:DOI",
