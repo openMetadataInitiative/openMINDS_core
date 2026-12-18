@@ -34,7 +34,10 @@
       ]
     },
     "hash": {
-      "_instruction": "Add the hash that was generated for this local file instance.",
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "_instruction": "Add all hashes that were generated for this local file instance.",
       "_embeddedTypes": [
         "core:Hash"
       ]
